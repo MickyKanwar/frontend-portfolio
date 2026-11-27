@@ -18,6 +18,7 @@ import PhoneIcon from '@mui/icons-material/Phone';
 import SportsBasketballIcon from '@mui/icons-material/SportsBasketball';
 import HelpOutlineOutlinedIcon from '@mui/icons-material/HelpOutlineOutlined';
 import RestaurantIcon from '@mui/icons-material/Restaurant';
+import { GiGuitarHead } from 'react-icons/gi';
 
 interface CardItem {
     id: string;
@@ -74,7 +75,7 @@ const interestCards: CardItem[] = [
         id: 'Singing',
         title: 'Singing & Playing Guitar',
         content: 'Passionate musician crafting melodies and strumming strings—music is my creative outlet.',
-        icon: <RestaurantIcon sx={{ color: '#D97706', fontSize: 22 }} />,
+        icon: <GiGuitarHead style={{ color: '#D97706', fontSize: 22 }} />,
     },
 ];
 

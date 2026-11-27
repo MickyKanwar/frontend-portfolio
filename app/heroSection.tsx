@@ -38,7 +38,7 @@ function HeroSection() {
                             {/* Badge */}
                             <Box sx={{ mb: 3 }}>
                                 <Chip
-                                    label="ASPIRING PRODUCT MANAGER | 5+ Years of Tech Program Experience"
+                                    label="Product Engineer | 5+ Years of Tech Program Experience"
                                     sx={{
                                         backgroundColor: 'rgba(168, 85, 247, 0.1)',
                                         color: '#a855f7',
